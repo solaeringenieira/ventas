@@ -448,20 +448,10 @@ const ventasLinks = [
 const allViews = computed(() => {
   let _views = [
     {
-      name: 'All Views',
+      name: 'Ventas',
       hideLabel: true,
       opened: true,
-      views: filterLinks(links),
-    },
-    {
-      name: 'Ventas',
-      opened: true,
       views: filterLinks(ventasLinks),
-    },
-    {
-      name: 'Más',
-      opened: false,
-      views: filterLinks(moreLinks),
     },
   ]
   if (getPublicViews().length) {

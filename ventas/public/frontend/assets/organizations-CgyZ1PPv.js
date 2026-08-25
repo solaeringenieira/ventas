@@ -1,0 +1,2 @@
+import{e6 as i,ap as s,Z as c,L as u}from"./index-61Gv2Kbr.js";const f=i("crm-organizations",()=>{let t=u({});const a=s(),n=c({url:"crm.api.session.get_organizations",cache:"organizations",initialData:[],auto:!0,transform(o){for(let r of o)t[r.name]=r;return o},onError(o){o&&o.exc_type==="AuthenticationError"&&a.push("/login")}});function e(o){return t[o]}return{organizations:n,getOrganization:e}});export{f as o};
+//# sourceMappingURL=organizations-CgyZ1PPv.js.map

@@ -24,7 +24,7 @@ async function shouldCapturePersona() {
 const routes = [
   {
     path: '/',
-    name: 'Home',
+    redirect: { name: 'Ventas' },
   },
   {
     path: '/notifications',
