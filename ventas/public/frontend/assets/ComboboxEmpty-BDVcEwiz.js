@@ -1,0 +1,2 @@
+import{k as l,er as n,b as u,h as p,w as i,y as m,C as d,z as C,S as f,u as _,ee as c,B as v,x}from"./index-CSuMFn-u.js";var b=l({__name:"ComboboxEmpty",props:{asChild:{type:Boolean,required:!1},as:{type:null,required:!1}},setup(o){const a=o,e=n(),r=x(()=>e.ignoreFilter.value?e.allItems.value.size===0:e.filterState.value.count===0);return(s,t)=>r.value?(u(),p(_(c),C(f({key:0},a)),{default:i(()=>[m(s.$slots,"default",{},()=>[t[0]||(t[0]=d("No options"))])]),_:3},16)):v("v-if",!0)}}),k=b;export{k as C};
+//# sourceMappingURL=ComboboxEmpty-BDVcEwiz.js.map

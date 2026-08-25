@@ -1,0 +1,2 @@
+import{K as r,G as l,L as c}from"./GroupByIcon-CsB7Qdly.js";import{dA as p,dl as n}from"./index-CSuMFn-u.js";const{getView:w}=p();function o(i){return{list:{label:__("List"),icon:n(c)},group_by:{label:__("Group By"),icon:n(l)},kanban:{label:__("Kanban"),icon:n(r)}}[i]}function _(i,a,s){let t=a||"list",e=w(i,t,s);return e&&!e.icon&&(e.icon=o(t).icon),e||o(t)}export{_ as g};
+//# sourceMappingURL=view-WOnhRDRP.js.map
