@@ -1,0 +1,2 @@
+import{V as n,b as r,c as t,e}from"./index-BVBnLPo9.js";const s={},l={xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor","stroke-width":"1.5","stroke-linecap":"round","stroke-linejoin":"round"};function c(i,o){return r(),t("svg",l,[...o[0]||(o[0]=[e("rect",{x:"2",y:"3",width:"20",height:"14",rx:"2",ry:"2"},null,-1),e("line",{x1:"8",y1:"21",x2:"16",y2:"21"},null,-1),e("line",{x1:"12",y1:"17",x2:"12",y2:"21"},null,-1)])])}const a=n(s,[["render",c]]);export{a as S};
+//# sourceMappingURL=SoftwareIcon-BACde_FT.js.map

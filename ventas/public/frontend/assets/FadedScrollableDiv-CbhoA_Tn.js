@@ -1,0 +1,2 @@
+import{V as s,b as l,h as o,w as n,y as c,au as d,q as i}from"./index-BVBnLPo9.js";const p={__name:"FadedScrollableDiv",props:{as:{type:String,default:"div"},maskLength:{type:Number,default:30},orientation:{type:String,default:"vertical"}},setup(e){const a=e,t=i(null);return(r,u)=>(l(),o(d(a.as||"div"),{ref_key:"scrollableDiv",ref:t},{default:n(()=>[c(r.$slots,"default",{},void 0,!0)]),_:3},512))}},_=s(p,[["__scopeId","data-v-9176442c"]]);export{_ as F};
+//# sourceMappingURL=FadedScrollableDiv-CbhoA_Tn.js.map

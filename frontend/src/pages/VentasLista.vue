@@ -93,6 +93,7 @@ async function load() {
   const c = cfg.value
   const fields = ['name', 'custom_crm_deal', c.amount]
   if (c.hasStatus) fields.push('status')
+  if (c.doctype !== 'Journal Entry') fields.push('currency')
   try {
     data.value = await call('frappe.client.get_list', {
       doctype: c.doctype,
@@ -130,7 +131,7 @@ const rows = computed(() => {
   return d.map((x) => ({
     name: x.name,
     status: x.status || '',
-    monto: x[amt] != null ? Number(x[amt]).toLocaleString() : '',
+    monto: x[amt] != null ? (x.currency || 'USD') + ' ' + Number(x[amt]).toLocaleString() : '',
     deal: x.custom_crm_deal || '',
   }))
 })
