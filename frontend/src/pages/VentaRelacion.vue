@@ -84,12 +84,21 @@
         </div>
       </div>
     </div>
+      <div class="rounded-lg border">
+        <div class="border-b px-4 py-3 text-base font-semibold text-ink-gray-8">
+          {{ __('Comisiones') }}
+        </div>
+        <div class="p-2">
+          <ComisionesArea doctype="CRM Deal" :docname="dealId" />
+        </div>
+      </div>
   </div>
 </template>
 
 <script setup>
 import LayoutHeader from '@/components/LayoutHeader.vue'
 import Link from '@/components/Controls/Link.vue'
+import ComisionesArea from '@/components/Activities/ComisionesArea.vue'
 import { getMeta } from '@/stores/meta'
 import {
   Breadcrumbs,
